@@ -1,0 +1,20 @@
+{
+  "name": "Deftari DZ — دفتري",
+  "short_name": "Deftari",
+  "description": "Carnet de crédit, caisse et paiements en attente pour commerçants et artisans — دفتر الكريدي والصندوق للتجار والحرفيين",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b3d2e",
+  "theme_color": "#0b3d2e",
+  "lang": "ar",
+  "dir": "auto",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
