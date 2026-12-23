@@ -1,7 +1,7 @@
 {
   "name": "Deftari — دفتري",
   "short_name": "Deftari",
-  "description": "Carnet de crédit, caisse et paiements en attente pour commerçants et artisans — دفتر الكريدي والصندوق للتجار والحرفيين",
+  "description": "Ce que vos clients vous doivent, votre caisse et vos échéances. Pour commerçants, artisans et tous les professionnels — دفتر ديون الزبائن والصندوق للتجار والحرفيين وكل المهنيين",
   "id": "./",
   "start_url": "./",
   "scope": "./",
